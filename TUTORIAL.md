@@ -6,7 +6,7 @@
 
 ## 1. Установка
 
-1. Открой [страницу релизов](https://github.com/sektxnt/sektxnt-music/releases/latest) и скачай **`sektxnt-music.exe`**.
+1. Открой [страницу релизов](https://github.com/sektxnt/sektxnt-vk-music/releases/latest) и скачай **`sektxnt-music.exe`**.
 2. Перенеси файл в любую папку (например, `C:\Users\<имя>\Apps\`) и запусти двойным кликом.
    - Windows может показать предупреждение SmartScreen («Система Windows защитила ваш компьютер»), потому что exe не подписан. Жми **Подробнее → Выполнить в любом случае**.
 3. При первом запуске приложение открывает VK Музыку. Войди в свой аккаунт прямо в окне — профиль (cookies, сессия) хранится в WebView2 и больше спрашивать не будет.
@@ -50,7 +50,7 @@ C:\Users\<имя>\Downloads\VkMusicPortable_Downloads\
 Нужно: **Windows 10/11 x64**, **[.NET 10 SDK](https://dotnet.microsoft.com/download)**.
 
 ```powershell
-git clone https://github.com/sektxnt/sektxnt-music.git
+git clone https://github.com/sektxnt/sektxnt-vk-music.git
 cd sektxnt-music
 dotnet publish "src/sektxnt-music/sektxnt music.csproj" -c Release
 ```

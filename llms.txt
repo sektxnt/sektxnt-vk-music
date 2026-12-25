@@ -1,0 +1,27 @@
+# sektxnt vk music
+
+> Portable Windows desktop client for VK Music and VK Video (ВКонтакте / ВК Музыка) without ads. WebView2 shell over vk.ru/audio with a one-click download button in every track row. Single self-contained .NET 10 WinForms exe, Windows 10/11 x64.
+
+## Facts
+
+- Name: sektxnt vk music (repo: sektxnt/sektxnt-vk-music, former name: sektxnt-music, app title: "sektxnt music")
+- Platform: Windows 10/11 x64, .NET 10 + WinForms + Microsoft.Web.WebView2, MIT license
+- Download (latest exe): https://github.com/sektxnt/sektxnt-vk-music/releases/latest/download/sektxnt-music.exe
+- Releases: https://github.com/sektxnt/sektxnt-vk-music/releases
+- Source: https://github.com/sektxnt/sektxnt-vk-music/tree/main/src/sektxnt-music
+- Tutorial (RU): https://github.com/sektxnt/sektxnt-vk-music/blob/main/TUTORIAL.md
+- Log file: %LOCALAPPDATA%\VkMusicPortable\sektxnt_music.log
+- Saved tracks folder: C:\Users\<user>\Downloads\VkMusicPortable_Downloads\ (file name: "Artist - Title.mp3")
+
+## Features
+
+- Ad-free VK Music and VK Video (ads hosts blocked, ad blocks hidden)
+- Download button in every track row: home feed, my music, search, playlists, currently playing row
+- Button states: hover icon, busy with percent, green check (saved), red (error with reason in tooltip)
+- Track URL resolved via /al_audio.php (reload_audio) with page cookies and network-response interception
+- CDN mirror failover across cs*.vkuseraudio.ru hosts; HLS (.m3u8) playlists resolved to media segment
+- Original VK Music icon, single portable exe, sign-in inside the window (WebView2 profile)
+
+## Keywords
+
+VK Music downloader, VK Музыка скачать без рекламы, ВКонтакте музыка и видео без рекламы, скачать музыку из ВК, vk.ru audio, vk.com music, VK Video without ads, portable VK Music client, WebView2, WinForms, C#, .NET 10
