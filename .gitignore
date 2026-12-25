@@ -1,0 +1,15 @@
+# build artifacts
+bin/
+obj/
+publish/
+*.user
+*.suo
+.vs/
+.idea/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# local logs / dumps
+*.log
